@@ -22,11 +22,12 @@ Claudeが、一般事業主行動計画（次世代育成支援対策推進法�
    - 拡張機能：https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn で［Chromeに追加］を押し、今Claudeを使っているのと同じアカウントでログインします。
    - Claude Code の場合は `claude --chrome` で起動します。デスクトップアプリの場合は「設定」→「カスタマイズ」→「コネクタ」→「Claude in Chrome」をオンにします。
 2. このスキルを、Claudeに入れます。
-   - Claude Code の場合：
-     ```bash
-     git clone https://github.com/WellConsultant/koudou-keikaku-hiroba-skill.git
-     cp -R koudou-keikaku-hiroba-skill/skills/koudou-keikaku-hiroba ~/.claude/skills/
+   - Claude Code の場合（このページのリンクから選んで入れます）：
      ```
+     /plugin marketplace add WellConsultant/koudou-keikaku-hiroba-skill
+     /plugin install koudou-keikaku-hiroba@akutsu-skills
+     ```
+     `/plugin` を開いて、一覧から「koudou-keikaku-hiroba」を選んで入れることもできます。
    - claude.ai の場合：`skills/koudou-keikaku-hiroba` フォルダをZIPにして、設定画面の「スキル」からアップロードします。
 3. Claudeに「一般事業主行動計画を作って、両立支援のひろばで公表して」と頼みます。
 

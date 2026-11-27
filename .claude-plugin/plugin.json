@@ -1,0 +1,6 @@
+{
+  "name": "koudou-keikaku-hiroba",
+  "description": "一般事業主行動計画を作り、Claudeがブラウザを操作して両立支援のひろばへの登録まで進めるスキル",
+  "version": "1.0.0",
+  "author": { "name": "あくつ行政書士事務所" }
+}
