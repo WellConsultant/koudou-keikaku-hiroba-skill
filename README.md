@@ -16,7 +16,7 @@
    ```bash
    cp -R koudou-keikaku-hiroba-skill/skills/koudou-keikaku-hiroba ~/.claude/skills/
    ```
-3. Claude Code に「一般事業主行動計画を作って、両立支援のひろばで公表したい」と頼みます。
+3. Claude Code に「一般事業主行動計画を作って、両立支援のひろばで公表したい」と頼みます。Claude in Chrome があれば、ひろばの画面の入力もClaudeが行います（ログインIDとパスワードの入力と、最後の［登録する］ボタンは本人が行います）。
 
 ## Claude（claude.ai）で使う場合
 `skills/koudou-keikaku-hiroba` フォルダをZIPにして、claude.ai の設定画面の「スキル」からアップロードします。
