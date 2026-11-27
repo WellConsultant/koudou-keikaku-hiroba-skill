@@ -1,26 +1,33 @@
 # 一般事業主行動計画を作り、両立支援のひろばで公表するClaudeスキル
 
-一般事業主行動計画（次世代育成支援対策推進法）を作り、厚生労働省の「両立支援のひろば」で公表するまでを、Claude と一緒に進めるためのスキルとテンプレートです。
+Claudeが、一般事業主行動計画（次世代育成支援対策推進法）を作り、厚生労働省の「両立支援のひろば」への登録を、ブラウザを操作して進めます。
 
 作成：あくつ行政書士事務所
 
-## Claudeを使わずに使う場合
-`skills/koudou-keikaku-hiroba/assets/配布用_テンプレート一式/` の5つのファイルを、`0_はじめにお読みください.md` から順に使います。
+## Claudeがすること
+1. 行動計画に必要なこと（会社の情報・目標・対策）を、1つずつ質問します。
+2. 答えから、行動計画のWordとPDFを作ります。
+3. Chromeを操作して、両立支援のひろばを開き、会社の情報と計画の本文を入力します。最後の確認画面で、入力した内容を1項目ずつ照合します。
+4. 掲載されたら、会社のページのURLを探して渡します。補助金の申請画面に入れるURLです。
 
-## Claude Code で使う場合
-1. このリポジトリを取り込みます。
-   ```bash
-   git clone https://github.com/WellConsultant/koudou-keikaku-hiroba-skill.git
-   ```
-2. `skills/koudou-keikaku-hiroba` フォルダを `~/.claude/skills/` に入れます。
-   ```bash
-   cp -R koudou-keikaku-hiroba-skill/skills/koudou-keikaku-hiroba ~/.claude/skills/
-   ```
-3. Claude Code に「一般事業主行動計画を作って、両立支援のひろばで公表したい」と頼みます。Claude in Chrome があれば、ひろばの画面の入力もClaudeが行います（ログインIDとパスワードの入力と、最後の［登録する］ボタンは本人が行います）。
+## ご自身で行うこと
+- 利用規約への同意
+- ログインIDとパスワードの入力、メールで届くURLとワンタイムパスワードの入力
+- 「管理コード」の書き写し
+- 最後の［登録する］ボタン
 
-## Claude（claude.ai）で使う場合
-`skills/koudou-keikaku-hiroba` フォルダをZIPにして、claude.ai の設定画面の「スキル」からアップロードします。
+## 準備
+1. Chromeに、Claude in Chrome（拡張機能）を入れて、Claudeとつなぎます。
+   https://chromewebstore.google.com/detail/fcoeoabgfenejglbffodgkkbkcdhcgfn
+2. このスキルを、Claudeに入れます。
+   - Claude Code の場合：
+     ```bash
+     git clone https://github.com/WellConsultant/koudou-keikaku-hiroba-skill.git
+     cp -R koudou-keikaku-hiroba-skill/skills/koudou-keikaku-hiroba ~/.claude/skills/
+     ```
+   - claude.ai の場合：`skills/koudou-keikaku-hiroba` フォルダをZIPにして、設定画面の「スキル」からアップロードします。
+3. Claudeに「一般事業主行動計画を作って、両立支援のひろばで公表して」と頼みます。
 
 ## 注意
-- 法令・期限・画面の手順は変わることがあります。使う前に、最新の公式サイトで確かめます。
-- ログインID・パスワードは、会社の担当者が自分で決めて、自分で入れます。
+- ひろばの画面は変わることがあります。ログイン後の画面は、2026年11月の時点で、公式資料の画面イメージでしか照合できていません。
+- ブラウザ操作が途中で止まった時は、`skills/koudou-keikaku-hiroba/assets/配布用_テンプレート一式/4_公表手順書.md` の手順で、続きを進められます。
