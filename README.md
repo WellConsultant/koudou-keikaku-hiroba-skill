@@ -17,8 +17,10 @@ Claudeが、一般事業主行動計画（次世代育成支援対策推進法�
 - 最後の［登録する］ボタン
 
 ## 準備
-1. Chromeに、Claude in Chrome（拡張機能）を入れて、Claudeとつなぎます。
-   https://chromewebstore.google.com/detail/fcoeoabgfenejglbffodgkkbkcdhcgfn
+1. Chromeに、Claude in Chrome（拡張機能）を入れて、Claudeとつなぎます。分からない時は、Claudeに「Chromeの設定を案内して」と頼めば、Claudeが1つずつ案内します（スキルの手順0）。
+   - Claudeの有料プラン（Pro・Max・Team・Enterprise）で使えます。
+   - 拡張機能：https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn で［Chromeに追加］を押し、今Claudeを使っているのと同じアカウントでログインします。
+   - Claude Code の場合は `claude --chrome` で起動します。デスクトップアプリの場合は「設定」→「カスタマイズ」→「コネクタ」→「Claude in Chrome」をオンにします。
 2. このスキルを、Claudeに入れます。
    - Claude Code の場合：
      ```bash
